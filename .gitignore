@@ -26,3 +26,7 @@ yarn-error.log*
 .vscode
 
 # .env
+.env
+
+# Agents / Skills
+.agents/skills/skill-creator/
