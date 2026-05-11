@@ -29,4 +29,14 @@ yarn-error.log*
 .env
 
 # Agents / Skills
-.agents/skills/skill-creator/
+.agents/skills/skill-creator/
+
+# Temporary files
+.temp/
+
+# Skills lock
+skills-lock.json
+
+# Workspace
+*.code-workspace
+
